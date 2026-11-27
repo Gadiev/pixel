@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Manrope:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+/* Дизайн-токены из макета Figma */
+@theme {
+  --color-cream: #fdfbf7;
+  --color-sand: #f4efe5;
+  --color-pine: #064e3b;
+  --color-pine-2: #0a6049;
+  --color-gold: #d97706;
+  --color-gold-soft: #f5e7ce;
+  --color-ink: #17332c;
+  --color-muted: #5a6a62;
+  --color-line: #deddd5;
+  --color-paper: #fffefb;
+
+  --font-display: "Amiri", Georgia, serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+  button:not(:disabled),
+  select {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  ::selection {
+    background: var(--color-gold-soft);
+  }
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+  select,
+  input {
+    font-family: inherit;
+  }
+}

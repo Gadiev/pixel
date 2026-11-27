@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<radialGradient id="bg" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#0f7a5c"/><stop offset="1" stop-color="#043a2b"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6c765"/><stop offset="1" stop-color="#c76a06"/></linearGradient>
+</defs>
+<circle cx="256" cy="256" r="256" fill="url(#bg)"/>
+<circle cx="256" cy="256" r="244" fill="none" stroke="#f5e7ce" stroke-opacity=".35" stroke-width="3"/>
+<circle cx="470.3" cy="344.8" r="4" fill="#f5e7ce" opacity=".7"/><circle cx="344.8" cy="470.3" r="4" fill="#f5e7ce" opacity=".7"/><circle cx="167.2" cy="470.3" r="4" fill="#f5e7ce" opacity=".7"/><circle cx="41.7" cy="344.8" r="4" fill="#f5e7ce" opacity=".7"/><circle cx="41.7" cy="167.2" r="4" fill="#f5e7ce" opacity=".7"/><circle cx="167.2" cy="41.7" r="4" fill="#f5e7ce" opacity=".7"/><circle cx="344.8" cy="41.7" r="4" fill="#f5e7ce" opacity=".7"/><circle cx="470.3" cy="167.2" r="4" fill="#f5e7ce" opacity=".7"/>
+<polygon points="256.0,66.0 311.9,121.1 390.4,121.6 390.9,200.1 446.0,256.0 390.9,311.9 390.4,390.4 311.9,390.9 256.0,446.0 200.1,390.9 121.6,390.4 121.1,311.9 66.0,256.0 121.1,200.1 121.6,121.6 200.1,121.1" fill="url(#gold)"/>
+<polygon points="256.0,66.0 311.9,121.1 390.4,121.6 390.9,200.1 446.0,256.0 390.9,311.9 390.4,390.4 311.9,390.9 256.0,446.0 200.1,390.9 121.6,390.4 121.1,311.9 66.0,256.0 121.1,200.1 121.6,121.6 200.1,121.1" fill="none" stroke="#fff3d6" stroke-opacity=".5" stroke-width="3"/>
+<circle cx="256" cy="256" r="112" fill="#064e3b"/>
+<circle cx="256" cy="256" r="104" fill="none" stroke="#f5c36b" stroke-width="3"/>
+<path d="M256 168a20 20 0 1 0 14 34a16 16 0 1 1-14-34z" fill="#f6c765" transform="translate(0,-4)"/>
+<path d="M256 300C230 282 192 278 164 288V222C192 212 230 216 256 234Z" fill="#fdfbf7"/>
+<path d="M256 300C282 282 320 278 348 288V222C320 212 282 216 256 234Z" fill="#f4efe5"/>
+<path d="M256 234V300" stroke="#064e3b" stroke-width="4"/>
+<path d="M178 242c22-6 44-4 66 8M178 258c22-6 44-4 66 8M334 242c-22-6-44-4-66 8M334 258c-22-6-44-4-66 8" fill="none" stroke="#0a6049" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+<path d="M164 292c30-10 70-6 92 14c22-20 62-24 92-14" fill="none" stroke="#f6c765" stroke-width="5" stroke-linecap="round"/>
+</svg>
